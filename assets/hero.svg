@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img">
+<title>Savio Mohan</title><desc>Software engineer in Bengaluru. Data systems, automation and applied AI.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0a1119"/><stop offset="1" stop-color="#112825"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#aae7d6" stroke-opacity=".11"/></pattern>
+<linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1e3c37"/><stop offset="1" stop-color="#13232d"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="418" rx="23" fill="url(#bg)" stroke="#354c4c" stroke-width="2"/>
+<rect x="1" y="1" width="998" height="418" rx="23" fill="url(#grid)"/>
+<path d="M56 319H944M56 76H944" stroke="#64827e" stroke-opacity=".55"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#a3edca" letter-spacing="2"><text x="58" y="54">ENGINEERING / 01</text><text x="941" y="54" text-anchor="end">BENGALURU · INDIA</text></g>
+<g font-family="DejaVu Sans,sans-serif" fill="#f0f8f6"><text x="54" y="175" font-size="74" font-weight="bold">Savio Mohan</text><text x="58" y="229" font-size="28" fill="#d3e6e5">I build systems that turn</text><text x="58" y="268" font-size="28" fill="#d3e6e5">data into decisions.</text></g>
+<g fill="url(#panel)" stroke="#78cdaf" stroke-width="2">
+<path d="M679 127 822 103 929 133 786 159Z"/><path d="M679 127v28l107 33 143-27v-28l-143 26Z"/>
+<path d="M679 181 822 157 929 187 786 213Z"/><path d="M679 181v28l107 33 143-27v-28l-143 26Z"/>
+<path d="M679 235 822 211 929 241 786 267Z"/><path d="M679 235v28l107 33 143-27v-28l-143 26Z"/>
+</g><path d="M786 159v29m0 25v29m0 25v29" stroke="#78cdaf" stroke-width="2"/>
+<g fill="#a3edca"><circle cx="913" cy="147" r="4"/><circle cx="913" cy="201" r="4"/><circle cx="913" cy="255" r="4"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#a3edca" letter-spacing="1"><text x="58" y="366">01 / DATA SYSTEMS</text><text x="361" y="366">02 / AUTOMATION</text><text x="674" y="366">03 / APPLIED AI</text></g>
+</svg>
