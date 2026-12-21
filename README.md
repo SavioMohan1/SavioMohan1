@@ -1,4 +1,4 @@
-![Savio Mohan, software engineer in Bengaluru. From data to decisions: data systems, automation and applied AI.](assets/intro.gif)
+![Savio Mohan, software engineer in Bengaluru. From data to decisions: data systems, automation and applied AI.](assets/intro-clear.gif)
 
 [Portfolio](https://saviomohan1.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/savio-mohan-5278a020b/) · [Savi Tech AI](https://www.instagram.com/savvy_tech_ai/)
 
